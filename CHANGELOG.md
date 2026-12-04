@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update opentelemetry-go monorepo to v1.48.0 by @renovate[bot] in [#771](https://github.com/nicholas-fedor/go-remove/pull/771)
 - Update github.com/charmbracelet/ultraviolet digest to 9eea7fd by @renovate[bot] in [#769](https://github.com/nicholas-fedor/go-remove/pull/769)
 - Update step-security/harden-runner action to v2.24.0 by @renovate[bot] in [#767](https://github.com/nicholas-fedor/go-remove/pull/767)
 - Update module charm.land/bubbletea/v2 to v2.2.0 by @renovate[bot] in [#765](https://github.com/nicholas-fedor/go-remove/pull/765)
