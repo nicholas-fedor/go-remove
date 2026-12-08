@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update go module directive to v1.27.5 by @renovate[bot] in [#775](https://github.com/nicholas-fedor/go-remove/pull/775)
 - Update github.com/charmbracelet/ultraviolet digest to 39a2990 by @renovate[bot] in [#773](https://github.com/nicholas-fedor/go-remove/pull/773)
 - Update opentelemetry-go monorepo to v1.48.0 by @renovate[bot] in [#771](https://github.com/nicholas-fedor/go-remove/pull/771)
 - Update github.com/charmbracelet/ultraviolet digest to 9eea7fd by @renovate[bot] in [#769](https://github.com/nicholas-fedor/go-remove/pull/769)
