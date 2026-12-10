@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module golang.org/x/term to v0.49.0 by @renovate[bot] in [#787](https://github.com/nicholas-fedor/go-remove/pull/787)
 - Update module golang.org/x/sys to v0.51.0 by @renovate[bot] in [#785](https://github.com/nicholas-fedor/go-remove/pull/785)
 - Update github/codeql-action digest to 8195958 by @renovate[bot] in [#783](https://github.com/nicholas-fedor/go-remove/pull/783)
 - Update module github.com/bits-and-blooms/bitset to v1.30.0 by @renovate[bot] in [#781](https://github.com/nicholas-fedor/go-remove/pull/781)
