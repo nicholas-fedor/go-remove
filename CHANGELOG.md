@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update nicholas-fedor/govulncheck-action action to v1.1.3 by @renovate[bot] in [#797](https://github.com/nicholas-fedor/go-remove/pull/797)
+- Update module github.com/charmbracelet/x/ansi to v0.12.1 by @renovate[bot] in [#796](https://github.com/nicholas-fedor/go-remove/pull/796)
 - Update peter-evans/create-pull-request action to v8.1.4 by @renovate[bot] in [#794](https://github.com/nicholas-fedor/go-remove/pull/794)
 - Update github/codeql-action digest to 536ab0c by @renovate[bot] in [#793](https://github.com/nicholas-fedor/go-remove/pull/793)
 - Update module github.com/google/flatbuffers to v26 by @renovate[bot] in [#791](https://github.com/nicholas-fedor/go-remove/pull/791)
