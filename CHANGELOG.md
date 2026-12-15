@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update peter-evans/create-pull-request action to v8.1.4 by @renovate[bot] in [#794](https://github.com/nicholas-fedor/go-remove/pull/794)
+- Update github/codeql-action digest to 536ab0c by @renovate[bot] in [#793](https://github.com/nicholas-fedor/go-remove/pull/793)
 - Update module github.com/google/flatbuffers to v26 by @renovate[bot] in [#791](https://github.com/nicholas-fedor/go-remove/pull/791)
 - Update module github.com/mattn/go-runewidth to v0.0.33 by @renovate[bot] in [#789](https://github.com/nicholas-fedor/go-remove/pull/789)
 - Update module golang.org/x/term to v0.49.0 by @renovate[bot] in [#787](https://github.com/nicholas-fedor/go-remove/pull/787)
