@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/stretchr/objx to v0.9.0 by @renovate[bot] in [#800](https://github.com/nicholas-fedor/go-remove/pull/800)
+- Update module github.com/klauspost/compress to v1.21.0 by @renovate[bot] in [#799](https://github.com/nicholas-fedor/go-remove/pull/799)
 - Update nicholas-fedor/govulncheck-action action to v1.1.3 by @renovate[bot] in [#797](https://github.com/nicholas-fedor/go-remove/pull/797)
 - Update module github.com/charmbracelet/x/ansi to v0.12.1 by @renovate[bot] in [#796](https://github.com/nicholas-fedor/go-remove/pull/796)
 - Update peter-evans/create-pull-request action to v8.1.4 by @renovate[bot] in [#794](https://github.com/nicholas-fedor/go-remove/pull/794)
