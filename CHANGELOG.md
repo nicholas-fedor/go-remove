@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module charm.land/bubbletea/v2 to v2.4.1 by @renovate[bot] in [#805](https://github.com/nicholas-fedor/go-remove/pull/805)
+- Update github.com/charmbracelet/ultraviolet digest to 4a8c41a by @renovate[bot] in [#804](https://github.com/nicholas-fedor/go-remove/pull/804)
 - Update module charm.land/bubbletea/v2 to v2.4.0 by @renovate[bot] in [#802](https://github.com/nicholas-fedor/go-remove/pull/802)
 - Update module github.com/stretchr/objx to v0.9.0 by @renovate[bot] in [#800](https://github.com/nicholas-fedor/go-remove/pull/800)
 - Update module github.com/klauspost/compress to v1.21.0 by @renovate[bot] in [#799](https://github.com/nicholas-fedor/go-remove/pull/799)
