@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module charm.land/bubbletea/v2 to v2.4.0 by @renovate[bot] in [#802](https://github.com/nicholas-fedor/go-remove/pull/802)
 - Update module github.com/stretchr/objx to v0.9.0 by @renovate[bot] in [#800](https://github.com/nicholas-fedor/go-remove/pull/800)
 - Update module github.com/klauspost/compress to v1.21.0 by @renovate[bot] in [#799](https://github.com/nicholas-fedor/go-remove/pull/799)
 - Update nicholas-fedor/govulncheck-action action to v1.1.3 by @renovate[bot] in [#797](https://github.com/nicholas-fedor/go-remove/pull/797)
