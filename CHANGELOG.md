@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update golangci/golangci-lint-action action to v10 by @renovate[bot] in [#809](https://github.com/nicholas-fedor/go-remove/pull/809)
 - Update step-security/harden-runner action to v2.24.1 by @renovate[bot] in [#807](https://github.com/nicholas-fedor/go-remove/pull/807)
 - Update module charm.land/bubbletea/v2 to v2.4.1 by @renovate[bot] in [#805](https://github.com/nicholas-fedor/go-remove/pull/805)
 - Update github.com/charmbracelet/ultraviolet digest to 4a8c41a by @renovate[bot] in [#804](https://github.com/nicholas-fedor/go-remove/pull/804)
