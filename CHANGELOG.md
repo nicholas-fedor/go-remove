@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update securego/gosec action to v2.31.0 by @renovate[bot] in [#813](https://github.com/nicholas-fedor/go-remove/pull/813)
 - Update module github.com/bits-and-blooms/bitset to v1.30.1 by @renovate[bot] in [#811](https://github.com/nicholas-fedor/go-remove/pull/811)
 - Update golangci/golangci-lint-action action to v10 by @renovate[bot] in [#809](https://github.com/nicholas-fedor/go-remove/pull/809)
 - Update step-security/harden-runner action to v2.24.1 by @renovate[bot] in [#807](https://github.com/nicholas-fedor/go-remove/pull/807)
