@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/charmbracelet/x/ansi to v0.12.2 by @renovate[bot] in [#815](https://github.com/nicholas-fedor/go-remove/pull/815)
 - Update securego/gosec action to v2.31.0 by @renovate[bot] in [#813](https://github.com/nicholas-fedor/go-remove/pull/813)
 - Update module github.com/bits-and-blooms/bitset to v1.30.1 by @renovate[bot] in [#811](https://github.com/nicholas-fedor/go-remove/pull/811)
 - Update golangci/golangci-lint-action action to v10 by @renovate[bot] in [#809](https://github.com/nicholas-fedor/go-remove/pull/809)
