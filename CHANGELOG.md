@@ -10,6 +10,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update codecov/codecov-action action to v7.2.0 by @renovate[bot] in [#822](https://github.com/nicholas-fedor/go-remove/pull/822)
+- Update module github.com/bits-and-blooms/bitset to v1.30.2 by @renovate[bot] in [#821](https://github.com/nicholas-fedor/go-remove/pull/821)
+
+## [0.4.3] - 2026-12-23
+
+### Chores
+
 - Update nicholas-fedor/go-proxy-pull-action action to v1.1.53 by @renovate[bot] in [#819](https://github.com/nicholas-fedor/go-remove/pull/819)
 - Update nicholas-fedor/actionlint-action action to v1.0.20 by @renovate[bot] in [#818](https://github.com/nicholas-fedor/go-remove/pull/818)
 - Update module github.com/mattn/go-runewidth to v0.0.34 by @renovate[bot] in [#816](https://github.com/nicholas-fedor/go-remove/pull/816)
@@ -938,7 +945,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Compare Releases
 
-- [unreleased](https://github.com/nicholas-fedor/go-remove/compare/v0.4.2...HEAD)
+- [unreleased](https://github.com/nicholas-fedor/go-remove/compare/v0.4.3...HEAD)
+- [0.4.3](https://github.com/nicholas-fedor/go-remove/compare/v0.4.2...v0.4.3)
 - [0.4.2](https://github.com/nicholas-fedor/go-remove/compare/v0.4.1...v0.4.2)
 - [0.4.1](https://github.com/nicholas-fedor/go-remove/compare/v0.4.0...v0.4.1)
 - [0.4.0](https://github.com/nicholas-fedor/go-remove/compare/v0.3.4...v0.4.0)
