@@ -10,6 +10,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update nicholas-fedor/go-proxy-pull-action action to v1.1.53 by @renovate[bot] in [#819](https://github.com/nicholas-fedor/go-remove/pull/819)
+- Update nicholas-fedor/actionlint-action action to v1.0.20 by @renovate[bot] in [#818](https://github.com/nicholas-fedor/go-remove/pull/818)
+- Update module github.com/mattn/go-runewidth to v0.0.34 by @renovate[bot] in [#816](https://github.com/nicholas-fedor/go-remove/pull/816)
 - Update module github.com/charmbracelet/x/ansi to v0.12.2 by @renovate[bot] in [#815](https://github.com/nicholas-fedor/go-remove/pull/815)
 - Update securego/gosec action to v2.31.0 by @renovate[bot] in [#813](https://github.com/nicholas-fedor/go-remove/pull/813)
 - Update module github.com/bits-and-blooms/bitset to v1.30.1 by @renovate[bot] in [#811](https://github.com/nicholas-fedor/go-remove/pull/811)
