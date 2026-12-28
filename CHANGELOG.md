@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update nicholas-fedor/actionlint-action action to v1.0.21 by @renovate[bot] in [#832](https://github.com/nicholas-fedor/go-remove/pull/832)
 - Update module github.com/xo/terminfo to v1.4.0 by @renovate[bot] in [#830](https://github.com/nicholas-fedor/go-remove/pull/830)
 - Update module github.com/bits-and-blooms/bitset to v1.30.3 by @renovate[bot] in [#828](https://github.com/nicholas-fedor/go-remove/pull/828)
 - Update nicholas-fedor/govulncheck-action action to v1.1.4 by @renovate[bot] in [#826](https://github.com/nicholas-fedor/go-remove/pull/826)
