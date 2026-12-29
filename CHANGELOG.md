@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module charm.land/bubbletea/v2 to v2.4.2 by @renovate[bot] in [#839](https://github.com/nicholas-fedor/go-remove/pull/839)
+- Update github.com/charmbracelet/ultraviolet digest to 6c80e1a by @renovate[bot] in [#838](https://github.com/nicholas-fedor/go-remove/pull/838)
 - Update module github.com/charmbracelet/x/ansi to v0.12.3 by @renovate[bot] in [#835](https://github.com/nicholas-fedor/go-remove/pull/835)
 - Update github.com/charmbracelet/ultraviolet digest to 248a43a by @renovate[bot] in [#834](https://github.com/nicholas-fedor/go-remove/pull/834)
 - Update nicholas-fedor/actionlint-action action to v1.0.21 by @renovate[bot] in [#832](https://github.com/nicholas-fedor/go-remove/pull/832)
