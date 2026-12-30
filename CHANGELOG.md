@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/xo/terminfo to v1.7.0 by @renovate[bot] in [#848](https://github.com/nicholas-fedor/go-remove/pull/848)
 - Update module charm.land/lipgloss/v2 to v2.1.2 by @renovate[bot] in [#846](https://github.com/nicholas-fedor/go-remove/pull/846)
 - Update peter-evans/create-pull-request action to v8.1.5 by @renovate[bot] in [#845](https://github.com/nicholas-fedor/go-remove/pull/845)
 - Update module github.com/charmbracelet/x/ansi to v0.12.4 by @renovate[bot] in [#842](https://github.com/nicholas-fedor/go-remove/pull/842)
