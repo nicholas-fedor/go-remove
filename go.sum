@@ -1,5 +1,5 @@
-charm.land/bubbletea/v2 v2.4.2 h1:8gy/kFCFrVEalaWATT7x8rSxza2wxnc1j7gxiM1i2OM=
-charm.land/bubbletea/v2 v2.4.2/go.mod h1:qVjikwd5HDmxFMgqFuHDjLk9Q9drsqUPYb/JlyCu7R0=
+charm.land/bubbletea/v2 v2.5.0 h1:xIEyM4yGBkp14KZXDuSxgS3V9cnORY91TwnlKSG0tlk=
+charm.land/bubbletea/v2 v2.5.0/go.mod h1:AvTLK/xCet1El1vvc8d8QZIf2Ar5UTLB0gmGMbZa3Bc=
 charm.land/cvt v1.0.0 h1:w+G3wT0fV/nty77xUGJdz8oe4poWadUVgodt5Dpw+ME=
 charm.land/cvt v1.0.0/go.mod h1:OLYWGXOZMWQ4//ZktSScq43CbXduTU/294zdknIrlRI=
 charm.land/lipgloss/v2 v2.1.2 h1:Yn5v1rTYVlN1k6apXQYuB/o7aObdOO+688L/kEaS9BU=
@@ -16,8 +16,8 @@ github.com/charmbracelet/ultraviolet v0.0.0-20261229074204-f495e02b24d4 h1:LeJ1+
 github.com/charmbracelet/ultraviolet v0.0.0-20261229074204-f495e02b24d4/go.mod h1:3WVhFXY9q6Me6BgD5jBUGX89Qh3f/smPTjU/pM5cojM=
 github.com/charmbracelet/x/ansi v0.12.4 h1:gK+wZFL1E6QmKvBWPz7ZSgfJ7efBAf6j+W93oxY/tNY=
 github.com/charmbracelet/x/ansi v0.12.4/go.mod h1:VriA6uP9b0coGYbav+i7CTkODxogU13dbMUUOcG9z4c=
-github.com/charmbracelet/x/exp/golden v0.0.0-20250806222409-83e3a29d542f h1:pk6gmGpCE7F3FcjaOEKYriCvpmIN4+6OS/RD0vm4uIA=
-github.com/charmbracelet/x/exp/golden v0.0.0-20250806222409-83e3a29d542f/go.mod h1:IfZAMTHB6XkZSeXUqriemErjAWCCzT0LwjKFYCZyw0I=
+github.com/charmbracelet/x/exp/golden v0.1.0 h1:qgUxGaHX4I8Fg077vD+54+qFmDWrgO19lTCQLblHWko=
+github.com/charmbracelet/x/exp/golden v0.1.0/go.mod h1:6fMpcW6iwN/kX+xJ52eqVWsDiBTe0UJD24JLoHFe+P0=
 github.com/charmbracelet/x/exp/ordered v0.1.0 h1:55/qLwjIh0gL0Vni+QAWk7T/qRVP6sBf+2agPBgnOFE=
 github.com/charmbracelet/x/exp/ordered v0.1.0/go.mod h1:5UHwmG+is5THxMyCJHNPCn2/ecI07aKNrW+LcResjJ8=
 github.com/charmbracelet/x/term v0.2.2 h1:xVRT/S2ZcKdhhOuSP4t5cLi5o+JxklsoEObBSgfgZRk=
