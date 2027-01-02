@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update copyright year to 2027 by @nicholas-fedor in [#855](https://github.com/nicholas-fedor/go-remove/pull/855)
 - Update module github.com/rs/zerolog to v1.36.0 by @renovate[bot] in [#854](https://github.com/nicholas-fedor/go-remove/pull/854)
 - Update module charm.land/bubbletea/v2 to v2.5.0 by @renovate[bot] in [#851](https://github.com/nicholas-fedor/go-remove/pull/851)
 - Update peter-evans/create-pull-request action to v8.1.6 by @renovate[bot] in [#850](https://github.com/nicholas-fedor/go-remove/pull/850)
