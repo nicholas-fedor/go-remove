@@ -7,7 +7,7 @@ require (
 	charm.land/lipgloss/v2 v2.1.2
 	github.com/dgraph-io/badger/v4 v4.9.6
 	github.com/rivo/uniseg v0.4.7
-	github.com/rs/zerolog v1.35.1
+	github.com/rs/zerolog v1.36.0
 	github.com/spf13/cobra v1.10.2
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/sys v0.51.0
