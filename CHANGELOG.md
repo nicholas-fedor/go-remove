@@ -8,6 +8,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Continuous Integration
+
+- Switch to install-cosign-action by @nicholas-fedor in [#857](https://github.com/nicholas-fedor/go-remove/pull/857)
+
 ### Chores
 
 - Update github.com/charmbracelet/ultraviolet digest to c6c7003 by @renovate[bot] in [#858](https://github.com/nicholas-fedor/go-remove/pull/858)
