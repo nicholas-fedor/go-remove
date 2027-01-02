@@ -14,6 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update peter-evans/create-pull-request action to v8.1.7 by @renovate[bot] in [#861](https://github.com/nicholas-fedor/go-remove/pull/861)
 - Update github.com/charmbracelet/ultraviolet digest to c6c7003 by @renovate[bot] in [#858](https://github.com/nicholas-fedor/go-remove/pull/858)
 
 ## [0.4.4] - 2027-01-02
