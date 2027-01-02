@@ -1,7 +1,7 @@
 //go:build windows
 
 /*
-Copyright © 2026 Nicholas Fedor <nick@nickfedor.com>
+Copyright © 2027 Nicholas Fedor <nick@nickfedor.com>
 SPDX-License-Identifier: AGPL-3.0-or-later
 */
 
