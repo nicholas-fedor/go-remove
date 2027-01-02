@@ -10,6 +10,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update github.com/charmbracelet/ultraviolet digest to c6c7003 by @renovate[bot] in [#858](https://github.com/nicholas-fedor/go-remove/pull/858)
+
+## [0.4.4] - 2027-01-02
+
+### Chores
+
 - Update copyright year to 2027 by @nicholas-fedor in [#855](https://github.com/nicholas-fedor/go-remove/pull/855)
 - Update module github.com/rs/zerolog to v1.36.0 by @renovate[bot] in [#854](https://github.com/nicholas-fedor/go-remove/pull/854)
 - Update module charm.land/bubbletea/v2 to v2.5.0 by @renovate[bot] in [#851](https://github.com/nicholas-fedor/go-remove/pull/851)
@@ -963,7 +969,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Compare Releases
 
-- [unreleased](https://github.com/nicholas-fedor/go-remove/compare/v0.4.3...HEAD)
+- [unreleased](https://github.com/nicholas-fedor/go-remove/compare/v0.4.4...HEAD)
+- [0.4.4](https://github.com/nicholas-fedor/go-remove/compare/v0.4.3...v0.4.4)
 - [0.4.3](https://github.com/nicholas-fedor/go-remove/compare/v0.4.2...v0.4.3)
 - [0.4.2](https://github.com/nicholas-fedor/go-remove/compare/v0.4.1...v0.4.2)
 - [0.4.1](https://github.com/nicholas-fedor/go-remove/compare/v0.4.0...v0.4.1)
